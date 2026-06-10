@@ -1,6 +1,6 @@
-# 🌿 IoT Tarım Yönetim Paneli (IoT Agriculture Dashboard)
+#  IoT Tarım Yönetim Paneli (IoT Agriculture Dashboard)
 
-Bu proje; tarımsal alanlardan veya seralardan toplanan sensör verilerini (hava sıcaklığı, hava nemi, toprak sıcaklığı, enerji tüketimi) anlık olarak izlemek, görselleştirmek ve yönetmek için geliştirilmiş modern ve dinamik bir web arayüzüdür. 
+Bu web projesi 'Nesnelerin İnterneti' dersi için hazırladığımız ESP32 tabanlı tarımsal alanlardan toplanan sensör verilerini hava nemi, toprak sıcaklığı, enerji tüketimi anlık olarak izlemek, görselleştirmek ve yönetmek için geliştirilmiş modern ve dinamik bir web arayüzüdür. 
 
 Uygulama, **MQTT (WebSockets)** protokolü üzerinden ESP32 gibi IoT cihazlarıyla çift yönlü haberleşir ve **Gemini 2.5 Flash** yapay zeka modeli ile geçmiş sensör verilerini analiz ederek kullanıcılara durum değerlendirmesi sunar.
 
@@ -20,7 +20,7 @@ Uygulama, **MQTT (WebSockets)** protokolü üzerinden ESP32 gibi IoT cihazlarıy
 
 ---
 
-## 🛠️ Teknolojiler ve Bağımlılıklar
+##  Teknolojiler ve Bağımlılıklar
 
 Projede kullanılan başlıca kütüphaneler ve araçlar şunlardır:
 
@@ -33,7 +33,7 @@ Projede kullanılan başlıca kütüphaneler ve araçlar şunlardır:
 
 ---
 
-## 📋 Sistem Gereksinimleri
+##  Sistem Gereksinimleri
 
 Projeyi kendi bilgisayarınızda çalıştırmadan önce aşağıdaki gereksinimlerin yüklü olduğundan emin olun:
 
@@ -44,7 +44,7 @@ Projeyi kendi bilgisayarınızda çalıştırmadan önce aşağıdaki gereksinim
 
 ---
 
-## 🚀 Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 Projeyi yerel makinenizde çalıştırmak için sırasıyla aşağıdaki adımları uygulayın:
 
@@ -64,7 +64,7 @@ npm install
 Proje kök dizininde bir `.env` dosyası oluşturun ve aşağıdaki değişkenleri kendi MQTT ve Gemini bilgilerinizle doldurun (Mevcut örnek değerler aşağıdadır):
 
 ```env
-VITE_MQTT_BROKER=wss://c7c401e3bfbf4ea3b5bc57bfa47d0ecc.s1.eu.hivemq.cloud:8884/mqtt
+VITE_MQTT_BROKER=mqtt_adresi
 VITE_MQTT_USER=kullanici_adiniz
 VITE_MQTT_PASSWORD=sifreniz
 VITE_MQTT_TOPIC=tarim_isitma/1/telemetry
